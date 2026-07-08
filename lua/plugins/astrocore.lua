@@ -1,5 +1,3 @@
-if true then return {} end -- WARN: REMOVE THIS LINE TO ACTIVATE THIS FILE
-
 -- AstroCore provides a central place to modify mappings, vim options, autocommands, and more!
 -- Configuration documentation can be found with `:h astrocore`
 -- NOTE: We highly recommend setting up the Lua Language Server (`:LspInstall lua_ls`)
@@ -40,11 +38,40 @@ return {
     -- vim options can be configured here
     options = {
       opt = { -- vim.opt.<key>
+        -- line numbers: hybrid (relative + absolute)
         relativenumber = true, -- sets vim.opt.relativenumber
         number = true, -- sets vim.opt.number
-        spell = false, -- sets vim.opt.spell
         signcolumn = "yes", -- sets vim.opt.signcolumn to yes
+        spell = false, -- sets vim.opt.spell
         wrap = false, -- sets vim.opt.wrap
+
+        mouse = "a", -- enable mouse in all modes
+        showmode = false, -- statusline already shows the mode
+        breakindent = true, -- keep indent on wrapped lines
+        undofile = true, -- persistent undo history across sessions
+
+        -- searching: case-insensitive unless the query has a capital
+        ignorecase = true,
+        smartcase = true,
+
+        updatetime = 250, -- faster CursorHold / swap write
+        timeoutlen = 300, -- quicker mapped-sequence timeout (which-key)
+
+        -- new splits open to the right and below
+        splitright = true,
+        splitbelow = true,
+
+        -- show whitespace
+        list = true,
+        listchars = { tab = "» ", trail = "·", nbsp = "␣" },
+
+        inccommand = "split", -- live preview of :substitute
+        cursorline = true, -- highlight the current line
+        scrolloff = 10, -- keep 10 lines of context around the cursor
+        confirm = true, -- prompt to save instead of failing on quit
+
+        -- WSL2: share the Windows clipboard so yank/paste crosses over
+        clipboard = "unnamedplus",
       },
       g = { -- vim.g.<key>
         -- configure global vim variables (vim.g)
