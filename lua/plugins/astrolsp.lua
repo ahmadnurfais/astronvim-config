@@ -1,5 +1,3 @@
-if true then return {} end -- WARN: REMOVE THIS LINE TO ACTIVATE THIS FILE
-
 -- AstroLSP allows you to customize the features in AstroNvim's LSP configuration engine
 -- Configuration documentation can be found with `:h astrolsp`
 -- NOTE: We highly recommend setting up the Lua Language Server (`:LspInstall lua_ls`)
@@ -29,8 +27,13 @@ return {
         },
       },
       disabled = { -- disable formatting capabilities for the listed language servers
-        -- disable lua_ls formatting capability if you want to use StyLua to format your lua code
-        -- "lua_ls",
+        -- Let dedicated formatters win over the language server for these filetypes:
+        "lua_ls", -- use stylua instead
+        "vtsls", -- JS/TS: use prettier instead
+        "html", -- use prettier instead
+        "cssls", -- use prettier instead
+        "jsonls", -- use prettier instead
+        -- NOTE: ruff is intentionally NOT disabled; it is our Python formatter.
       },
       timeout_ms = 1000, -- default format timeout
       -- filter = function(client) -- fully override the default formatting function
