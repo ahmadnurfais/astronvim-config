@@ -1,5 +1,3 @@
-if true then return {} end -- WARN: REMOVE THIS LINE TO ACTIVATE THIS FILE
-
 -- Customize Treesitter
 -- --------------------
 -- Treesitter customizations are handled with AstroCore
@@ -15,9 +13,30 @@ return {
       indent = true, -- enable/disable treesitter based indentation
       auto_install = true, -- enable/disable automatic installation of detected languages
       ensure_installed = {
+        -- editor / config essentials
         "lua",
+        "luadoc",
         "vim",
-        -- add more arguments for adding more treesitter parsers
+        "vimdoc",
+        "query",
+
+        -- Web (JS / TS / JSX / HTML / CSS / JSON)
+        "javascript",
+        "typescript",
+        "tsx",
+        "html",
+        "css",
+        "json",
+
+        -- Python
+        "python",
+
+        -- Markdown
+        "markdown",
+        "markdown_inline",
+
+        -- Shell
+        "bash",
       },
     },
   },
