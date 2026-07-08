@@ -109,3 +109,10 @@ if true then return {} end -- WARN: REMOVE THIS LINE TO ACTIVATE THIS FILE
 
 Remove that line to activate a file, then edit it. See the AstroNvim
 [documentation](https://docs.astronvim.com/) for the full configuration reference.
+
+### Adding language support
+
+To add a language server, formatter, linter, debugger, or Treesitter parser, see
+[`doc/adding-language-support.md`](doc/adding-language-support.md). In short: add
+the tool's `:Mason` package name to `ensure_installed` in `lua/plugins/mason.lua`,
+and AstroNvim connects it automatically.
