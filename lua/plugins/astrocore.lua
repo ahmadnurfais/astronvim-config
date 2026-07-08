@@ -86,6 +86,12 @@ return {
       n = {
         -- second key is the lefthand side of the map
 
+        -- open the Vim motions cheat sheet in a vertical split
+        ["<Leader>?"] = {
+          function() vim.cmd("vsplit " .. vim.fn.stdpath "config" .. "/doc/vim-motions-cheatsheet.md") end,
+          desc = "Vim motions cheat sheet",
+        },
+
         -- navigate buffer tabs
         ["]b"] = { function() require("astrocore.buffer").nav(vim.v.count1) end, desc = "Next buffer" },
         ["[b"] = { function() require("astrocore.buffer").nav(-vim.v.count1) end, desc = "Previous buffer" },
