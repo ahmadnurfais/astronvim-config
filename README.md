@@ -110,6 +110,12 @@ if true then return {} end -- WARN: REMOVE THIS LINE TO ACTIVATE THIS FILE
 Remove that line to activate a file, then edit it. See the AstroNvim
 [documentation](https://docs.astronvim.com/) for the full configuration reference.
 
+### Learning Vim motions
+
+New to Vim motions? See [`doc/vim-motions-cheatsheet.md`](doc/vim-motions-cheatsheet.md)
+for a one-page reference tuned to this setup. For practice, run `:VimBeGood` (a
+motion-drilling game installed by this config) for a few minutes a day.
+
 ### Adding language support
 
 To add a language server, formatter, linter, debugger, or Treesitter parser, see
