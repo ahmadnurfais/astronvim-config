@@ -128,6 +128,9 @@ shows every available follow-up, so you can discover mappings without memorizing
 | `Space l a`    | code action                             |
 | `Space l r`    | rename symbol                           |
 | `[d` / `]d`    | previous / next diagnostic              |
+| `Space a`      | Harpoon: pin current file               |
+| `Space H`      | Harpoon: open the pinned-files menu     |
+| `Space 1`-`4`  | Harpoon: jump to pinned file 1 to 4     |
 
 ## How to practice
 
