@@ -132,6 +132,32 @@ shows every available follow-up, so you can discover mappings without memorizing
 | `Space H`      | Harpoon: open the pinned-files menu     |
 | `Space 1`-`4`  | Harpoon: jump to pinned file 1 to 4     |
 
+## Git (lazygit)
+
+The Neo-tree "Git" source is only a flat list of changed files. For a VS Code
+style view that separates staged from unstaged, use lazygit.
+
+| Keys        | Does                                         |
+| ----------- | -------------------------------------------- |
+| `Space g g` | open lazygit in a floating window            |
+| `Space g`   | which-key menu of other git actions          |
+
+Inside lazygit (the panels are Unstaged changes and Staged changes):
+
+| Key       | Does                                            |
+| --------- | ----------------------------------------------- |
+| `Tab`     | move between panels (files, branches, commits)  |
+| `j` / `k` | move down / up the file list                    |
+| `Space`   | stage / unstage the selected file               |
+| `Enter`   | open a file to stage / unstage individual hunks |
+| `a`       | stage / unstage all                             |
+| `c`       | commit (opens a message editor)                 |
+| `P` / `p` | push / pull                                     |
+| `d`       | view diff, `x` shows the keybinding help        |
+| `q`       | quit back to Neovim                             |
+
+Neo-tree auto-refreshes when you close lazygit, so its git symbols stay current.
+
 ## How to practice
 
 1. Run `vimtutor` once, all the way through (about 30 minutes). Highest ROI.
