@@ -6,6 +6,10 @@
 ---@type LazySpec
 return {
   "AstroNvim/astrocore",
+  -- stylua: ignore
+  init = function()
+    require("external_file_refresh").setup()
+  end,
   ---@type AstroCoreOpts
   opts = {
     -- Configure core features of AstroNvim
@@ -38,6 +42,7 @@ return {
     -- vim options can be configured here
     options = {
       opt = { -- vim.opt.<key>
+        autoread = true,
         -- line numbers: hybrid (relative + absolute)
         relativenumber = true, -- sets vim.opt.relativenumber
         number = true, -- sets vim.opt.number
