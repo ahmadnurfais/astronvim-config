@@ -48,7 +48,7 @@ return {
         number = true, -- sets vim.opt.number
         signcolumn = "yes", -- sets vim.opt.signcolumn to yes
         spell = false, -- sets vim.opt.spell
-        wrap = false, -- sets vim.opt.wrap
+        wrap = true, -- sets vim.opt.wrap
 
         mouse = "a", -- enable mouse in all modes
         showmode = false, -- statusline already shows the mode
